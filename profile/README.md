@@ -34,9 +34,9 @@ A Vitrine cresce um pouco a cada aula, e cada aula tem a sua marca no histórico
 | 17 | Desfazer alterações no Git | [aula-17](https://github.com/joaodecodigo/vitrine/tree/aula-17) |
 | 18 | Branches, merge e conflito | [aula-18](https://github.com/joaodecodigo/vitrine/tree/aula-18) |
 | 19 | GitHub: push, pull e README | [aula-19](https://github.com/joaodecodigo/vitrine/tree/aula-19) |
-| 20 | GitHub: issues e pull request | [aula-20](https://github.com/joaodecodigo/vitrine/tree/aula-20) |
+| 20 | GitHub: perfil, issues e pull request | [aula-20](https://github.com/joaodecodigo/vitrine/tree/aula-20) |
 | 21 | Vitrine 1: planejar antes de codar | [aula-21](https://github.com/joaodecodigo/vitrine/tree/aula-21) |
-| 22 | HTML: de 1991 até hoje | [aula-22](https://github.com/joaodecodigo/vitrine/tree/aula-22) |
+| 22 | HTML: como o navegador lê | [aula-22](https://github.com/joaodecodigo/vitrine/tree/aula-22) |
 | 23 | HTML semântico | [aula-23](https://github.com/joaodecodigo/vitrine/tree/aula-23) |
 | 24 | Imagens e mídia | [aula-24](https://github.com/joaodecodigo/vitrine/tree/aula-24) |
 | 25 | Formulários | [aula-25](https://github.com/joaodecodigo/vitrine/tree/aula-25) |
@@ -48,7 +48,7 @@ A Vitrine cresce um pouco a cada aula, e cada aula tem a sua marca no histórico
 | 31 | Box model, unidades e clamp() | [aula-31](https://github.com/joaodecodigo/vitrine/tree/aula-31) |
 | 32 | Cores, fontes e variáveis | [aula-32](https://github.com/joaodecodigo/vitrine/tree/aula-32) |
 | 33 | Flexbox | [aula-33](https://github.com/joaodecodigo/vitrine/tree/aula-33) |
-| 34 | CSS Grid | [aula-34](https://github.com/joaodecodigo/vitrine/tree/aula-34) |
+| 34 | CSS Grid: o layout bento | [aula-34](https://github.com/joaodecodigo/vitrine/tree/aula-34) |
 | 35 | Responsivo moderno | [aula-35](https://github.com/joaodecodigo/vitrine/tree/aula-35) |
 | 36 | Animação com CSS | [aula-36](https://github.com/joaodecodigo/vitrine/tree/aula-36) |
 | 37 | Vitrine 3: o bento, as cores e o tema | [aula-37](https://github.com/joaodecodigo/vitrine/tree/aula-37) |
